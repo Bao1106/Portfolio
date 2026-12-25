@@ -43,6 +43,7 @@ jobs:
           mkdir -p _site/3d
           cp site-2d/index.html _site/
           cp -r site-2d/assets site-2d/personal-showcase _site/
+          cp -r site-2d/short-links/. _site/
           cp -r site-3d/index.html site-3d/Build site-3d/StreamingAssets _site/3d/
           echo "--- noi dung _site ---"
           find _site -maxdepth 2 | sort

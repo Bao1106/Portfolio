@@ -64,6 +64,9 @@ Repo chỉ có một site GitHub Pages nên workflow gom cả hai bản vào m�
 File `.github/workflows/deploy.yml` giống hệt nhau ở cả hai branch và checkout cả hai, nên push
 branch nào cũng deploy đủ cả hai bản — không còn cảnh branch này đè branch kia.
 
+Địa chỉ ngắn in trong CV (`/Portfolio/paw`, `/tower`, `/vr`, `/tea`) là các trang chuyển hướng trong `short-links/<id>/`,
+tự nhảy tới `#/p/<id>`. Thêm project mới thì copy một thư mục rồi đổi id; workflow tự copy hết, không phải sửa.
+
 Lần đầu phải bật thủ công: **Settings → Pages → Source: GitHub Actions**.
 
 ## Ghi chú kỹ thuật
