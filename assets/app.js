@@ -514,6 +514,77 @@ const PERSONAL_PROJECTS = [
     tech: ['Unity 6', 'URP', 'C#', 'Level Solver', 'Automated Playtest', 'OAuth', 'Cloud Save'],
   },
   {
+    id: 'tea',
+    title: 'Rain Tea Stall (Trà Mưa)',
+    meta: 'Solo · Unity 6 (URP 2D) · DOTween · WebGL · 10/2026 – 12/2026',
+    screen: () => '<img class="pr-thumb" src="assets/media/rain-tea-stall-title.jpg" alt="" loading="lazy" decoding="async" />',
+    tags: [{ t: 'Narrative Game' }, { t: 'EN / VI', sec: true }, { t: 'WebGL · itch.io', sec: true }],
+    sub: {
+      en: 'Solo Developer · Unity 6 (URP 2D), C#, DOTween, WebGL · 10/2026 – 12/2026 · Live on itch.io',
+      vi: 'Solo Developer · Unity 6 (URP 2D), C#, DOTween, WebGL · 10/2026 – 12/2026 · Đã phát hành trên itch.io',
+    },
+    link: { label: { en: 'Play on itch.io', vi: 'Chơi trên itch.io' }, href: 'https://yesodb06.itch.io/rain-tea-stall' },
+    body: {
+      en: `
+      <img class="modal-video wide" src="assets/media/rain-tea-stall-pour.jpg" width="1280" height="720" alt="Pouring a glass of tea at the stall on a rainy night" />
+      <p>Designed and built solo: a cozy tea-brewing story set over one rainy night in Saigon. Players read clues in the dialogue, brew one of 792 possible recipes, and the tea and the reply they pick change how each guest's story ends. Fully playable in English and Vietnamese.</p>
+      <h4>Data-driven dialogue</h4>
+      <ul>
+        <li>660+ bilingual rows in CSV, chosen by a seeded selector that matches conditions: recipe, tea score, reply and earlier guests</li>
+        <li>The selector prefers the most specific line and avoids lines seen in earlier plays</li>
+      </ul>
+      <h4>Architecture &amp; testing</h4>
+      <ul>
+        <li>MVC with all game rules in a separate C# assembly with no scene or UI code, and an event-driven state machine</li>
+        <li>420+ EditMode tests, including scoring checks over every recipe, plus a data validator that catches broken dialogue conditions and missing art</li>
+      </ul>
+      <h4>WebGL release</h4>
+      <ul>
+        <li>Autosave in the browser after each guest, and audio unlocked on the first click</li>
+        <li>A fixed 16:9 canvas in any window and a rotate prompt on phones</li>
+      </ul>
+      <h4>Art &amp; music</h4>
+      <ul>
+        <li>Pictures made with Gemini, music made with Suno</li>
+      </ul>
+      <div class="metric-row">
+        <div class="metric-box"><div class="num">792</div><div class="label">possible recipes</div></div>
+        <div class="metric-box"><div class="num">660+</div><div class="label">bilingual dialogue rows</div></div>
+        <div class="metric-box"><div class="num">420+</div><div class="label">EditMode tests</div></div>
+      </div>
+    `,
+      vi: `
+      <img class="modal-video wide" src="assets/media/rain-tea-stall-pour.jpg" width="1280" height="720" alt="Rót trà ở quán trong đêm mưa" />
+      <p>Tự thiết kế và làm một mình: một câu chuyện pha trà ấm áp trong một đêm mưa Sài Gòn. Người chơi đọc gợi ý trong lời thoại, pha một trong 792 công thức, rồi ly trà và câu trả lời mình chọn sẽ thay đổi cái kết của từng vị khách. Chơi trọn vẹn bằng cả tiếng Anh và tiếng Việt.</p>
+      <h4>Dialogue data-driven</h4>
+      <ul>
+        <li>660+ dòng thoại song ngữ trong CSV, được chọn bằng một selector có seed, khớp theo điều kiện: công thức, điểm trà, câu trả lời và các khách trước đó</li>
+        <li>Selector ưu tiên câu khớp cụ thể nhất và tránh những câu đã gặp ở lần chơi trước</li>
+      </ul>
+      <h4>Kiến trúc &amp; test</h4>
+      <ul>
+        <li>MVC với toàn bộ luật chơi nằm trong một assembly C# riêng, không dính code scene hay UI, cùng state machine event-driven</li>
+        <li>420+ EditMode test, gồm cả kiểm tra điểm trên mọi công thức, kèm data validator bắt điều kiện thoại bị hỏng và art bị thiếu</li>
+      </ul>
+      <h4>Release WebGL</h4>
+      <ul>
+        <li>Autosave trong trình duyệt sau mỗi khách, audio được mở khoá ở lần click đầu tiên</li>
+        <li>Canvas cố định 16:9 trong mọi kích thước cửa sổ và lời nhắc xoay máy trên điện thoại</li>
+      </ul>
+      <h4>Hình &amp; nhạc</h4>
+      <ul>
+        <li>Hình làm bằng Gemini, nhạc làm bằng Suno</li>
+      </ul>
+      <div class="metric-row">
+        <div class="metric-box"><div class="num">792</div><div class="label">công thức</div></div>
+        <div class="metric-box"><div class="num">660+</div><div class="label">dòng thoại song ngữ</div></div>
+        <div class="metric-box"><div class="num">420+</div><div class="label">EditMode test</div></div>
+      </div>
+    `,
+    },
+    tech: ['Unity 6', 'URP 2D', 'C#', 'DOTween', 'WebGL', 'MVC', 'EditMode Tests'],
+  },
+  {
     id: 'tower',
     title: 'Tower Defense (3D Sci-Fi)',
     meta: 'Solo · Unity 2022 (URP) · DOTween · 05/2026 – Present',

@@ -34,7 +34,7 @@ Sửa các hằng số đầu file [`assets/app.js`](assets/app.js):
 | `EXPERIENCE` | 4 công việc trong timeline, mỗi cái một mảng `points` |
 | `SKILLS` | thẻ skill: tên, icon, tag (không còn thanh %) |
 | `WORK_PROJECTS` | 4 project làm ở công ty (phần Projects của CV) |
-| `PERSONAL_PROJECTS` | 4 project cá nhân (phần Portfolio của CV) |
+| `PERSONAL_PROJECTS` | 5 project cá nhân (phần Portfolio của CV) |
 
 Project có video demo thì thêm `media: { video, poster, wide? }` — `wide: true` cho clip quay ngang (tràn hết modal), bỏ trống cho clip quay dọc (bó 280px). Thẻ của project có video hiện luôn `poster`, và thứ tự trong section "Gameplay Videos" lấy theo `VIDEO_ORDER`; project không có video tự xuống "More Projects".
 
@@ -50,6 +50,7 @@ badge mờ thay vì bặt tăm ("Demo on request" chỉ còn là phao cuối khi
 
 Thêm project mới: thêm một object vào mảng tương ứng, nếu muốn ảnh minh hoạ riêng thì viết một hàm
 `screen()` trả về HTML và thêm class nền vào `style.css` (xem `.sc-paw`, `.sc-tower`, `.sc-pose`…).
+Chỉ có ảnh chụp, chưa có video thì cho `screen()` trả về `<img class="pr-thumb">` và đặt ảnh ở đầu `body` (xem `tea`).
 
 ## Deploy
 
