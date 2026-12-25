@@ -715,8 +715,8 @@ const I18N = {
   heroBadge: { en: 'Available for opportunities', vi: 'Đang mở cho cơ hội mới' },
   heroRole: { en: 'Mobile Game Developer (Unity) · 4+ Years', vi: 'Mobile Game Developer (Unity) · 4+ năm' },
   heroTagline: {
-    en: 'Shipping mobile games with Unity, from core loop to store release. Every project below has a gameplay video.',
-    vi: 'Làm game mobile bằng Unity, từ core loop đến lúc lên store. Mỗi project bên dưới đều có video gameplay.',
+    en: 'Shipping mobile games with Unity, from core loop to store release. Most projects below have a gameplay video.',
+    vi: 'Làm game mobile bằng Unity, từ core loop đến lúc lên store. Hầu hết project bên dưới đều có video gameplay.',
   },
   versionSwitch: { en: '🎮 View the 3D build (Unity WebGL) →', vi: '🎮 Xem bản 3D (Unity WebGL) →' },
   showcaseLink: { en: '🎬 Personal showcase video (6:52) →', vi: '🎬 Video giới thiệu 2 game cá nhân (6:52) →' },
