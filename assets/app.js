@@ -538,6 +538,12 @@ const PERSONAL_PROJECTS = [
         <li>MVC with all game rules in a separate C# assembly with no scene or UI code, and an event-driven state machine</li>
         <li>420+ EditMode tests, including scoring checks over every recipe, plus a data validator that catches broken dialogue conditions and missing art</li>
       </ul>
+      <h4>Design decisions</h4>
+      <ul>
+        <li><strong>Conditions instead of a branching tree:</strong> with 792 possible cups, each line states when it fits and a general line covers the rest, so a special case is just one more CSV row.</li>
+        <li><strong>Events instead of coroutines:</strong> timed steps go through a single method, so tests can play a whole visit instantly, without waiting.</li>
+        <li><strong>CSV instead of one ScriptableObject per line:</strong> both languages sit side by side and a script can check them without opening Unity. The cost is no type safety, so I wrote a validator.</li>
+      </ul>
       <h4>WebGL release</h4>
       <ul>
         <li>Autosave in the browser after each guest, and audio unlocked on the first click</li>
@@ -565,6 +571,12 @@ const PERSONAL_PROJECTS = [
       <ul>
         <li>MVC với toàn bộ luật chơi nằm trong một assembly C# riêng, không dính code scene hay UI, cùng state machine event-driven</li>
         <li>420+ EditMode test, gồm cả kiểm tra điểm trên mọi công thức, kèm data validator bắt điều kiện thoại bị hỏng và art bị thiếu</li>
+      </ul>
+      <h4>Lý do chọn thiết kế</h4>
+      <ul>
+        <li><strong>Điều kiện thay vì cây thoại rẽ nhánh:</strong> có tới 792 ly trà khác nhau, nên mỗi câu thoại tự ghi điều kiện xuất hiện, trường hợp nào không có câu riêng thì dùng câu chung. Muốn thêm một trường hợp đặc biệt chỉ cần thêm một dòng CSV.</li>
+        <li><strong>Event thay vì coroutine:</strong> mọi bước có hẹn giờ đều đi qua một hàm duy nhất, nên test chạy hết một lượt khách ngay lập tức, không phải chờ.</li>
+        <li><strong>CSV thay vì mỗi câu một ScriptableObject:</strong> hai ngôn ngữ nằm cạnh nhau và script kiểm tra được mà không cần mở Unity. Đổi lại, CSV không có type safety, nên mình viết thêm một validator.</li>
       </ul>
       <h4>Release WebGL</h4>
       <ul>
