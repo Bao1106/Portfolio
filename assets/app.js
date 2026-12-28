@@ -466,17 +466,26 @@ const PERSONAL_PROJECTS = [
       </ul>
       <h4>Account &amp; cloud save</h4>
       <ul>
-        <li>Google and Apple sign-in (web OAuth) with whole-save cloud sync over a REST backend, offline handling and a conflict-choice screen</li>
+        <li>Google and Apple sign-in (web OAuth) with whole-save cloud sync over a REST backend, offline handling, a conflict-choice screen and account deletion</li>
+        <li>Sign-in fallback for Android devices without a Custom Tabs browser</li>
       </ul>
       <h4>Simulated water</h4>
       <ul>
         <li>Waves are solved on the GPU each frame on a small grid (173×253 cells, about 730 KB) instead of drawn as effects</li>
         <li>Hulls, oars, pet hops and boosters push the water, so wakes and ripples come out of the simulation, which sleeps when the sea is calm</li>
       </ul>
-      <h4>Game feel &amp; release</h4>
+      <h4>Game feel</h4>
       <ul>
-        <li>Boat dock-and-depart timing, pet hops and reactions, stars that hop onto the map after a win, chests that burst open, and booster effects readable on a small screen</li>
-        <li>Full Android release path solo: signed build, Play Console setup, store listing, data safety declaration, and the move from closed testing to a public release</li>
+        <li>Hand-tuned juice on a small easing and spring library: boat dock-and-depart timing, pet hops and idle life, stars that hop onto the map after a win, chests that burst open</li>
+        <li>A jetty warning as slots run out, win and fail beats with layered audio, booster effects readable on a small screen, and haptics with a settings toggle</li>
+      </ul>
+      <h4>Graphics tiers</h4>
+      <ul>
+        <li>Mobile Low/High render tiers picked by device at boot, with post-processing on High only and a live switch in Settings</li>
+      </ul>
+      <h4>Release pipeline</h4>
+      <ul>
+        <li>Took the Android build from closed testing to a public release solo: signed builds, Play Console setup, store listing, data safety declaration, and fixes from closed-testing feedback</li>
       </ul>
       <div class="metric-row">
         <div class="metric-box"><div class="num">100</div><div class="label">levels</div></div>
@@ -502,17 +511,26 @@ const PERSONAL_PROJECTS = [
       </ul>
       <h4>Tài khoản &amp; cloud save</h4>
       <ul>
-        <li>Đăng nhập Google và Apple (web OAuth), đồng bộ cả save lên cloud qua REST backend, xử lý offline và màn chọn khi xung đột</li>
+        <li>Đăng nhập Google và Apple (web OAuth), đồng bộ cả save lên cloud qua REST backend, xử lý offline, màn chọn khi xung đột và xóa tài khoản</li>
+        <li>Có sign-in fallback cho máy Android không có trình duyệt hỗ trợ Custom Tabs</li>
       </ul>
       <h4>Water simulation</h4>
       <ul>
         <li>Sóng được tính trên GPU mỗi frame trên một grid nhỏ (173×253 ô, khoảng 730 KB), không phải hiệu ứng vẽ sẵn</li>
         <li>Thân thuyền, mái chèo, cú nhảy của pet và booster đẩy nước, nên vệt sóng và gợn nước tự sinh ra từ simulation; biển lặng thì simulation tạm nghỉ</li>
       </ul>
-      <h4>Game feel &amp; release</h4>
+      <h4>Game feel</h4>
       <ul>
-        <li>Nhịp thuyền cập bến và rời bến, pet nhảy và phản ứng, sao nhảy lên bản đồ sau khi thắng, rương bung mở, hiệu ứng booster vẫn rõ trên màn hình nhỏ</li>
-        <li>Tự lo trọn đường release Android: signed build, setup Play Console, store listing, khai báo data safety, rồi từ closed testing lên bản phát hành công khai</li>
+        <li>Juice chỉnh tay trên một thư viện easing và spring nhỏ: nhịp thuyền cập bến và rời bến, pet nhảy và cử động lúc idle, sao nhảy lên bản đồ sau khi thắng, rương bung mở</li>
+        <li>Cầu tàu cảnh báo khi sắp hết slot, đoạn thắng và thua có audio nhiều lớp, hiệu ứng booster vẫn rõ trên màn hình nhỏ, haptics bật tắt được trong Settings</li>
+      </ul>
+      <h4>Graphics tiers</h4>
+      <ul>
+        <li>Hai render tier Mobile Low/High tự chọn theo máy lúc boot, post-processing chỉ có ở High, đổi được ngay trong Settings</li>
+      </ul>
+      <h4>Release pipeline</h4>
+      <ul>
+        <li>Một mình đưa bản Android từ closed testing lên bản phát hành công khai: signed build, setup Play Console, store listing, khai báo data safety và sửa lỗi theo feedback từ closed testing</li>
       </ul>
       <div class="metric-row">
         <div class="metric-box"><div class="num">100</div><div class="label">level</div></div>
