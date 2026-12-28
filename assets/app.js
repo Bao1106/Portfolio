@@ -446,13 +446,13 @@ const PERSONAL_PROJECTS = [
       vi: 'Solo Developer · Unity 6 (URP) · Portrait Mobile · 07/2026 – Present · Đã phát hành trên Google Play',
     },
     link: { label: { en: 'Get it on Google Play', vi: 'Tải trên Google Play' }, href: 'https://play.google.com/store/apps/details?id=com.tdk.pawvoyage.petsort' },
-    media: { video: 'assets/media/paw-voyage-demo.mp4', poster: 'assets/media/paw-voyage-poster.jpg' },
+    media: { video: 'assets/media/paw-voyage-demo.mp4?v=2', poster: 'assets/media/paw-voyage-poster.jpg?v=2' },
     body: {
       en: `
-      <p>A sorting puzzle (Bus-Sort style) designed and built solo, from core loop to meta progression. The video plays one session: the Sea Chart map, buying food in the shop and checking the bag, then level 67 and a 3-star win.</p>
+      <p>A sorting puzzle (Bus-Sort style) designed and built solo, from core loop to meta progression. The video is a shortened session: the Sea Chart, buying food in the shop and checking the bag, then level 67, a 3-star win and the star landing on the map. It shows the current development build, whose new art and map are not on the store yet.</p>
       <h4>Game &amp; meta</h4>
       <ul>
-        <li>100 levels across 2 zones, a level map with stars and chest rewards, boosters, pet hunger and thirst with food and water items, a shop and bag, onboarding, UI, VFX and audio</li>
+        <li>100 levels across 2 zones, a sea map that scrolls from level to level with stars and chest rewards, boosters, pet hunger and thirst with food and water items, a shop and bag, onboarding, UI, VFX and audio</li>
       </ul>
       <h4>Deterministic level pipeline</h4>
       <ul>
@@ -462,15 +462,20 @@ const PERSONAL_PROJECTS = [
       <h4>Architecture &amp; testing</h4>
       <ul>
         <li>Layered assemblies (Model / View / Controller) with a service registry</li>
-        <li>A headless EditMode simulation plays all 100 levels on every change; scripted bots record playthrough videos like the one above</li>
+        <li>540+ EditMode tests, including a headless simulation that plays all 100 levels; scripted bots record playthrough videos like the one above</li>
       </ul>
       <h4>Account &amp; cloud save</h4>
       <ul>
         <li>Google and Apple sign-in (web OAuth) with whole-save cloud sync over a REST backend, offline handling and a conflict-choice screen</li>
       </ul>
+      <h4>Simulated water</h4>
+      <ul>
+        <li>Waves are solved on the GPU each frame on a small grid (173×253 cells, about 730 KB) instead of drawn as effects</li>
+        <li>Hulls, oars, pet hops and boosters push the water, so wakes and ripples come out of the simulation, which sleeps when the sea is calm</li>
+      </ul>
       <h4>Game feel &amp; release</h4>
       <ul>
-        <li>Stylized water the boats sit and roll on, pet hops and reactions, boarding and booster effects readable on a small screen</li>
+        <li>Boat dock-and-depart timing, pet hops and reactions, stars that hop onto the map after a win, chests that burst open, and booster effects readable on a small screen</li>
         <li>Full Android release path solo: signed build, Play Console setup, store listing, data safety declaration, and the move from closed testing to a public release</li>
       </ul>
       <div class="metric-row">
@@ -480,10 +485,10 @@ const PERSONAL_PROJECTS = [
       </div>
     `,
       vi: `
-      <p>Puzzle sắp xếp (kiểu Bus-Sort) tự thiết kế và làm một mình, từ core loop đến meta progression. Video là một phiên chơi: bản đồ Sea Chart, mua đồ ăn trong shop và xem túi đồ, rồi level 67 và thắng 3 sao.</p>
+      <p>Puzzle sắp xếp (kiểu Bus-Sort) tự thiết kế và làm một mình, từ core loop đến meta progression. Video là một phiên chơi đã rút gọn: Sea Chart, mua đồ ăn trong shop và xem túi đồ, rồi level 67, thắng 3 sao và ngôi sao đáp xuống bản đồ. Đây là bản đang phát triển, hình ảnh và bản đồ mới chưa lên store.</p>
       <h4>Game &amp; meta</h4>
       <ul>
-        <li>100 level chia 2 zone, level map kèm sao và chest reward, booster, pet đói và khát với đồ ăn và nước, shop và túi đồ, onboarding, UI, VFX và audio</li>
+        <li>100 level chia 2 zone, bản đồ biển cuộn từ level này sang level khác, kèm sao và chest reward, booster, pet đói và khát với đồ ăn và nước, shop và túi đồ, onboarding, UI, VFX và audio</li>
       </ul>
       <h4>Pipeline level deterministic</h4>
       <ul>
@@ -493,15 +498,20 @@ const PERSONAL_PROJECTS = [
       <h4>Kiến trúc &amp; test</h4>
       <ul>
         <li>Assembly chia lớp (Model / View / Controller) với service registry</li>
-        <li>Simulation EditMode chạy headless qua cả 100 level sau mỗi thay đổi; bot có kịch bản quay video playthrough như video ở trên</li>
+        <li>Hơn 540 test EditMode, trong đó có simulation chạy headless qua cả 100 level; bot có kịch bản quay video playthrough như video ở trên</li>
       </ul>
       <h4>Tài khoản &amp; cloud save</h4>
       <ul>
         <li>Đăng nhập Google và Apple (web OAuth), đồng bộ cả save lên cloud qua REST backend, xử lý offline và màn chọn khi xung đột</li>
       </ul>
+      <h4>Water simulation</h4>
+      <ul>
+        <li>Sóng được tính trên GPU mỗi frame trên một grid nhỏ (173×253 ô, khoảng 730 KB), không phải hiệu ứng vẽ sẵn</li>
+        <li>Thân thuyền, mái chèo, cú nhảy của pet và booster đẩy nước, nên vệt sóng và gợn nước tự sinh ra từ simulation; biển lặng thì simulation tạm nghỉ</li>
+      </ul>
       <h4>Game feel &amp; release</h4>
       <ul>
-        <li>Nước stylized để thuyền nổi và lắc, pet nhảy và phản ứng, hiệu ứng boarding và booster vẫn rõ trên màn hình nhỏ</li>
+        <li>Nhịp thuyền cập bến và rời bến, pet nhảy và phản ứng, sao nhảy lên bản đồ sau khi thắng, rương bung mở, hiệu ứng booster vẫn rõ trên màn hình nhỏ</li>
         <li>Tự lo trọn đường release Android: signed build, setup Play Console, store listing, khai báo data safety, rồi từ closed testing lên bản phát hành công khai</li>
       </ul>
       <div class="metric-row">
