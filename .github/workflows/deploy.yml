@@ -32,11 +32,12 @@ jobs:
           ref: 2d_web
           path: site-2d
 
-      - name: Lay ban 3D (Unity WebGL, da build san)
-        uses: actions/checkout@v4
-        with:
-          ref: 3d_web
-          path: site-3d
+      # TAM TAT ban 3D (12/2026): /3d/ dang chuyen ve trang chu (short-links/3d). Bat lai: bo # o day va dong cp site-3d ben duoi.
+      # - name: Lay ban 3D (Unity WebGL, da build san)
+      #   uses: actions/checkout@v4
+      #   with:
+      #     ref: 3d_web
+      #     path: site-3d
 
       - name: Gom thanh mot site
         run: |
@@ -44,7 +45,7 @@ jobs:
           cp site-2d/index.html _site/
           cp -r site-2d/assets site-2d/personal-showcase _site/
           cp -r site-2d/short-links/. _site/
-          cp -r site-3d/index.html site-3d/Build site-3d/StreamingAssets _site/3d/
+          # cp -r site-3d/index.html site-3d/Build site-3d/StreamingAssets _site/3d/
           echo "--- noi dung _site ---"
           find _site -maxdepth 2 | sort
 
