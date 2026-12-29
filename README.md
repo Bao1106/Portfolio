@@ -59,10 +59,13 @@ Repo chỉ có một site GitHub Pages nên workflow gom cả hai bản vào m�
 | Đường dẫn | Bản | Nguồn |
 |---|---|---|
 | https://bao1106.github.io/Portfolio/ | 2D | branch `2d_web` (file tĩnh, copy thẳng) |
-| https://bao1106.github.io/Portfolio/3d/ | 3D (Unity WebGL) | branch `3d_web` (file tĩnh, build sẵn từ Unity) |
+| https://bao1106.github.io/Portfolio/3d/ | 3D (Unity WebGL), **đang tạm tắt**, chuyển về trang chủ | branch `3d_web` (file tĩnh, build sẵn từ Unity) |
 
 File `.github/workflows/deploy.yml` giống hệt nhau ở cả hai branch và checkout cả hai, nên push
 branch nào cũng deploy đủ cả hai bản — không còn cảnh branch này đè branch kia.
+
+**Bật lại bản 3D:** trong `deploy.yml` bỏ `#` ở bước checkout `3d_web` và dòng `cp -r site-3d/...` (sửa ở cả hai branch),
+rồi bỏ comment nút "Xem bản 3D" trong `index.html`.
 
 Địa chỉ ngắn in trong CV (`/Portfolio/paw`, `/tower`, `/vr`, `/tea`) là các trang chuyển hướng trong `short-links/<id>/`,
 tự nhảy tới `#/p/<id>`. Thêm project mới thì copy một thư mục rồi đổi id; workflow tự copy hết, không phải sửa.
